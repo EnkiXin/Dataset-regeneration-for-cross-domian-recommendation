@@ -1,0 +1,7 @@
+model choice ['BPRLightGCN']
+learning_rate choice [0.002,0.001,0.0005]
+setting choice ['source_passing','merge']
+delete choice [False]
+generate choice [False]
+train_mode choice ['Test','1']
+test_mode choice ['Test','1']

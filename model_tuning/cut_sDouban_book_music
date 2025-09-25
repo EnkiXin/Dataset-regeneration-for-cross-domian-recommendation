@@ -1,0 +1,12 @@
+alpha:0.2, cosine_threshold:0.9, delta:0.1, eval_batch_size:131072000, gamma:0.1, generate_setting:original, lambda:0.0001, learning_rate:0.001, loss_type:CE, model:CUT, train_batch_size:4096
+Valid result:
+recall@5 : 0.0163    recall@10 : 0.0371    recall@20 : 0.0591    recall@50 : 0.1146    mrr@5 : (0.0377+0j)    mrr@10 : (0.0463+0j)    mrr@20 : (0.0499+0j)    mrr@50 : (0.0538+0j)    ndcg@5 : (0.0212+0j)    ndcg@10 : (0.0279+0j)    ndcg@20 : (0.0339+0j)    ndcg@50 : (0.0482+0j)    hit@5 : 0.0712    hit@10 : 0.1353    hit@20 : 0.1916    hit@50 : 0.3146    precision@5 : 0.0162    precision@10 : 0.0166    precision@20 : 0.0134    precision@50 : 0.0104
+Test result:
+recall@5 : 0.0198    recall@10 : 0.0372    recall@20 : 0.0566    recall@50 : 0.1119    mrr@5 : (0.0446+0j)    mrr@10 : (0.0509+0j)    mrr@20 : (0.0547+0j)    mrr@50 : (0.0582+0j)    ndcg@5 : (0.026+0j)    ndcg@10 : (0.0296+0j)    ndcg@20 : (0.034+0j)    ndcg@50 : (0.0483+0j)    hit@5 : 0.0879    hit@10 : 0.1371    hit@20 : 0.1916    hit@50 : 0.3032    precision@5 : 0.0209    precision@10 : 0.018    precision@20 : 0.014    precision@50 : 0.0111
+
+alpha:0.2, cosine_threshold:0.9, delta:0.1, eval_batch_size:131072000, gamma:0.1, generate_setting:original, lambda:0.0001, learning_rate:0.0005, loss_type:CE, model:CUT, train_batch_size:4096
+Valid result:
+recall@5 : 0.0164    recall@10 : 0.0356    recall@20 : 0.0614    recall@50 : 0.1161    mrr@5 : (0.0376+0j)    mrr@10 : (0.045+0j)    mrr@20 : (0.0488+0j)    mrr@50 : (0.0528+0j)    ndcg@5 : (0.0211+0j)    ndcg@10 : (0.0269+0j)    ndcg@20 : (0.0341+0j)    ndcg@50 : (0.0483+0j)    hit@5 : 0.0764    hit@10 : 0.1344    hit@20 : 0.1916    hit@50 : 0.3172    precision@5 : 0.0167    precision@10 : 0.0163    precision@20 : 0.0134    precision@50 : 0.0105
+Test result:
+recall@5 : 0.0192    recall@10 : 0.0372    recall@20 : 0.0576    recall@50 : 0.1174    mrr@5 : (0.0447+0j)    mrr@10 : (0.0522+0j)    mrr@20 : (0.0556+0j)    mrr@50 : (0.0594+0j)    ndcg@5 : (0.0256+0j)    ndcg@10 : (0.0302+0j)    ndcg@20 : (0.0348+0j)    ndcg@50 : (0.0501+0j)    hit@5 : 0.0835    hit@10 : 0.1415    hit@20 : 0.1889    hit@50 : 0.3076    precision@5 : 0.02    precision@10 : 0.0185    precision@20 : 0.0141    precision@50 : 0.0113
+

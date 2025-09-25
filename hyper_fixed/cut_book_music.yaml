@@ -1,0 +1,87 @@
+model: CUT
+field_separator: "\t"
+gpu_id: 0
+reproducibility: True
+seed: 2024
+embedding_size: 64
+n_layers: 3
+learning_rate: 0.01
+#connect_way: mean
+stopping_step: 30
+learner: 'adam'
+source_domain:
+  dataset: DoubanBook
+  USER_ID_FIELD: user_id
+  ITEM_ID_FIELD: item_id
+  RATING_FIELD: rating
+  NEG_PREFIX: neg_
+  LABEL_FIELD: label
+  load_col:
+    inter: [user_id, item_id, rating]
+  user_inter_num_interval: "[5,inf)"
+  item_inter_num_interval: "[5,inf)"
+  val_interval:
+    rating: "[3,inf)"
+  drop_filter_field: True
+  train_neg_sample_args:
+    strategy: 'by'
+    by: 3
+    distribution: 'uniform'
+    dynamic': 'none'
+target_domain:
+  dataset: DoubanMusic
+  USER_ID_FIELD: user_id
+  ITEM_ID_FIELD: item_id
+  RATING_FIELD: rating
+  NEG_PREFIX: neg_
+  LABEL_FIELD: label
+  load_col:
+    inter: [user_id, item_id, rating,timestamp]
+  user_inter_num_interval: "[5,inf)"
+  item_inter_num_interval: "[5,inf)"
+  val_interval:
+    rating: "[3,inf)"
+  drop_filter_field: True
+  train_neg_sample_args:
+    strategy: 'by'
+    by: 3
+    distribution: 'uniform'
+    dynamic': 'none'
+epoch_num: 500
+train_batch_size: 32768
+eval_batch_size: 131072000
+valid_metric: HIT@10
+num_neg: 1
+
+eval_args:
+  split: {'RS': [0.8,0.1,0.1]}
+  group_by: user
+  order: RO
+  mode: full
+
+sample_num: 3
+single_model:
+  name: LightGCN
+  n_layers: 3
+raw_embedding_loss: True
+transform_weight: 0.1
+loss_type: 'CE'
+alpha: 0.2
+lambda: 1e-4
+gamma: 0.1
+delta: 0.1
+additional_user_samp: 3
+cosine_threshold: 0.7
+
+
+# generate settings
+add_edges: True
+filter_edges: True
+community_detection_method: 'louvain'
+generate_edges: 10000
+random_mask: 1000
+mask_num_overlap_users: 256
+generate_model_epochs: 500
+generate_learning_rate: 0.0001
+generate_layers: 2
+generate_mode: 'generate4all'

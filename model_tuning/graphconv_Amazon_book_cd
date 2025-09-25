@@ -1,0 +1,12 @@
+dglconv:GraphConv, eval_batch_size:13107200, learning_rate:0.0005, model:DGLGNN, train_batch_size:4096
+Valid result:
+recall@5 : 0.0473    recall@10 : 0.0772    recall@20 : 0.1221    recall@50 : 0.2118    mrr@5 : (0.0469+0j)    mrr@10 : (0.0535+0j)    mrr@20 : (0.0579+0j)    mrr@50 : (0.0617+0j)    ndcg@5 : (0.0373+0j)    ndcg@10 : (0.0473+0j)    ndcg@20 : (0.0598+0j)    ndcg@50 : (0.0802+0j)    hit@5 : 0.0867    hit@10 : 0.1374    hit@20 : 0.2024    hit@50 : 0.3219    precision@5 : 0.0185    precision@10 : 0.0157    precision@20 : 0.0126    precision@50 : 0.0089
+Test result:
+recall@5 : 0.0493    recall@10 : 0.0779    recall@20 : 0.1229    recall@50 : 0.2097    mrr@5 : (0.0488+0j)    mrr@10 : (0.055+0j)    mrr@20 : (0.0596+0j)    mrr@50 : (0.0633+0j)    ndcg@5 : (0.0397+0j)    ndcg@10 : (0.0488+0j)    ndcg@20 : (0.0612+0j)    ndcg@50 : (0.0812+0j)    hit@5 : 0.0886    hit@10 : 0.1363    hit@20 : 0.2036    hit@50 : 0.3211    precision@5 : 0.0198    precision@10 : 0.0161    precision@20 : 0.0128    precision@50 : 0.0092
+
+dglconv:GraphConv, eval_batch_size:13107200, learning_rate:0.001, model:DGLGNN, train_batch_size:4096
+Valid result:
+recall@5 : 0.0505    recall@10 : 0.0825    recall@20 : 0.1261    recall@50 : 0.2151    mrr@5 : (0.0482+0j)    mrr@10 : (0.055+0j)    mrr@20 : (0.0595+0j)    mrr@50 : (0.0632+0j)    ndcg@5 : (0.0392+0j)    ndcg@10 : (0.0497+0j)    ndcg@20 : (0.062+0j)    ndcg@50 : (0.0824+0j)    hit@5 : 0.0921    hit@10 : 0.1432    hit@20 : 0.2087    hit@50 : 0.326    precision@5 : 0.0201    precision@10 : 0.0165    precision@20 : 0.0132    precision@50 : 0.0092
+Test result:
+recall@5 : 0.0509    recall@10 : 0.0811    recall@20 : 0.1286    recall@50 : 0.2147    mrr@5 : (0.0515+0j)    mrr@10 : (0.0577+0j)    mrr@20 : (0.0625+0j)    mrr@50 : (0.0662+0j)    ndcg@5 : (0.0416+0j)    ndcg@10 : (0.0511+0j)    ndcg@20 : (0.0643+0j)    ndcg@50 : (0.084+0j)    hit@5 : 0.0929    hit@10 : 0.1403    hit@20 : 0.211    hit@50 : 0.3277    precision@5 : 0.0208    precision@10 : 0.0167    precision@20 : 0.0135    precision@50 : 0.0094
+

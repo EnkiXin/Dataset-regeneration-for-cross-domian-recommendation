@@ -1,0 +1,12 @@
+base_model:NeuMF, embedding_size:64, eval_batch_size:131072, generate_edges:100000, generate_model_epochs:300, generate_setting:original, latent_factor_model:BPR, learning_rate:0.001, loss_type:BPR, mapping_function:non_linear, model:DTCDR, overlap_batch_size:300, train_batch_size:4096
+Valid result:
+recall@5 : 0.0291    recall@10 : 0.0529    recall@20 : 0.0889    recall@50 : 0.1729    mrr@5 : (0.0276+0j)    mrr@10 : (0.033+0j)    mrr@20 : (0.0369+0j)    mrr@50 : (0.0405+0j)    ndcg@5 : (0.0222+0j)    ndcg@10 : (0.0302+0j)    ndcg@20 : (0.0403+0j)    ndcg@50 : (0.0594+0j)    hit@5 : 0.0574    hit@10 : 0.0983    hit@20 : 0.1548    hit@50 : 0.271    precision@5 : 0.0122    precision@10 : 0.0109    precision@20 : 0.0093    precision@50 : 0.0073
+Test result:
+recall@5 : 0.0312    recall@10 : 0.0543    recall@20 : 0.0919    recall@50 : 0.1757    mrr@5 : (0.0281+0j)    mrr@10 : (0.0332+0j)    mrr@20 : (0.0372+0j)    mrr@50 : (0.0409+0j)    ndcg@5 : (0.0238+0j)    ndcg@10 : (0.0315+0j)    ndcg@20 : (0.042+0j)    ndcg@50 : (0.0611+0j)    hit@5 : 0.0559    hit@10 : 0.0944    hit@20 : 0.1535    hit@50 : 0.27    precision@5 : 0.0122    precision@10 : 0.0109    precision@20 : 0.0094    precision@50 : 0.0074
+
+base_model:NeuMF, embedding_size:64, eval_batch_size:131072, generate_edges:100000, generate_model_epochs:300, generate_setting:original, latent_factor_model:BPR, learning_rate:0.0005, loss_type:BPR, mapping_function:non_linear, model:DTCDR, overlap_batch_size:300, train_batch_size:4096
+Valid result:
+recall@5 : 0.0299    recall@10 : 0.0556    recall@20 : 0.0936    recall@50 : 0.1758    mrr@5 : (0.0287+0j)    mrr@10 : (0.0341+0j)    mrr@20 : (0.0381+0j)    mrr@50 : (0.0416+0j)    ndcg@5 : (0.0232+0j)    ndcg@10 : (0.0317+0j)    ndcg@20 : (0.0422+0j)    ndcg@50 : (0.0609+0j)    hit@5 : 0.0564    hit@10 : 0.0983    hit@20 : 0.1575    hit@50 : 0.2715    precision@5 : 0.012    precision@10 : 0.011    precision@20 : 0.0094    precision@50 : 0.0073
+Test result:
+recall@5 : 0.0312    recall@10 : 0.055    recall@20 : 0.0924    recall@50 : 0.175    mrr@5 : (0.0296+0j)    mrr@10 : (0.035+0j)    mrr@20 : (0.0389+0j)    mrr@50 : (0.0425+0j)    ndcg@5 : (0.0244+0j)    ndcg@10 : (0.0322+0j)    ndcg@20 : (0.0425+0j)    ndcg@50 : (0.0613+0j)    hit@5 : 0.0586    hit@10 : 0.099    hit@20 : 0.1569    hit@50 : 0.2721    precision@5 : 0.0127    precision@10 : 0.0112    precision@20 : 0.0096    precision@50 : 0.0075
+

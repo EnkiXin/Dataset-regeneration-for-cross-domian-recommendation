@@ -1,0 +1,6 @@
+model choice ['GraphCDR']
+generate_setting choice ['original']
+learning_rate choice [0.002]
+conv choice ['lightgcn']
+delete choice [False]
+generate choice [False]

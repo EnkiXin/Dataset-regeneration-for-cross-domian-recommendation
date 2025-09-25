@@ -1,0 +1,5 @@
+model choice ['CoNet']
+learning_rate choice [0.0005,0.001,0.002,0.05]
+train_batch_size choice [256]
+delete choice [False]
+generate choice [False]

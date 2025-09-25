@@ -1,0 +1,12 @@
+dglconv:GraphConv, eval_batch_size:13107200, learning_rate:0.001, model:DGLGNN, train_batch_size:4096
+Valid result:
+recall@5 : 0.0205    recall@10 : 0.0325    recall@20 : 0.0515    recall@50 : 0.0955    mrr@5 : (0.0191+0j)    mrr@10 : (0.0222+0j)    mrr@20 : (0.0242+0j)    mrr@50 : (0.0263+0j)    ndcg@5 : (0.0157+0j)    ndcg@10 : (0.0195+0j)    ndcg@20 : (0.0243+0j)    ndcg@50 : (0.034+0j)    hit@5 : 0.0368    hit@10 : 0.0606    hit@20 : 0.0903    hit@50 : 0.1565    precision@5 : 0.0078    precision@10 : 0.0067    precision@20 : 0.0054    precision@50 : 0.0043
+Test result:
+recall@5 : 0.0171    recall@10 : 0.0298    recall@20 : 0.0482    recall@50 : 0.0882    mrr@5 : (0.0182+0j)    mrr@10 : (0.0213+0j)    mrr@20 : (0.0235+0j)    mrr@50 : (0.0253+0j)    ndcg@5 : (0.0143+0j)    ndcg@10 : (0.0184+0j)    ndcg@20 : (0.0232+0j)    ndcg@50 : (0.0318+0j)    hit@5 : 0.034    hit@10 : 0.0576    hit@20 : 0.09    hit@50 : 0.1502    precision@5 : 0.0075    precision@10 : 0.0067    precision@20 : 0.0056    precision@50 : 0.0043
+
+dglconv:GraphConv, eval_batch_size:13107200, learning_rate:0.0005, model:DGLGNN, train_batch_size:4096
+Valid result:
+recall@5 : 0.0177    recall@10 : 0.0314    recall@20 : 0.0522    recall@50 : 0.0933    mrr@5 : (0.0182+0j)    mrr@10 : (0.0213+0j)    mrr@20 : (0.0235+0j)    mrr@50 : (0.0256+0j)    ndcg@5 : (0.0143+0j)    ndcg@10 : (0.0187+0j)    ndcg@20 : (0.024+0j)    ndcg@50 : (0.0331+0j)    hit@5 : 0.0337    hit@10 : 0.0576    hit@20 : 0.0903    hit@50 : 0.1547    precision@5 : 0.007    precision@10 : 0.0065    precision@20 : 0.0054    precision@50 : 0.0043
+Test result:
+recall@5 : 0.0182    recall@10 : 0.033    recall@20 : 0.0487    recall@50 : 0.0869    mrr@5 : (0.0179+0j)    mrr@10 : (0.0212+0j)    mrr@20 : (0.0231+0j)    mrr@50 : (0.025+0j)    ndcg@5 : (0.0148+0j)    ndcg@10 : (0.0195+0j)    ndcg@20 : (0.0236+0j)    ndcg@50 : (0.032+0j)    hit@5 : 0.0348    hit@10 : 0.0602    hit@20 : 0.0892    hit@50 : 0.1476    precision@5 : 0.0077    precision@10 : 0.007    precision@20 : 0.0056    precision@50 : 0.0042
+

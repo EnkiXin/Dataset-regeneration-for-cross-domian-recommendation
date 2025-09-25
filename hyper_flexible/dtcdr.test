@@ -1,0 +1,6 @@
+model choice ['DTCDR']
+learning_rate choice [0.0005,0.001,0.002]
+base_model choice ['NeuMF', 'DMF']
+eval_batch_size choice [131072]
+delete choice [False]
+generate choice [False]

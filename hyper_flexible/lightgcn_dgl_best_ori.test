@@ -1,0 +1,7 @@
+model choice ['BPRLightGCN']
+dglconv choice ['LightGCN']
+setting choice ['source_passing']
+learning_rate choice [0.001,0.002,0.005]
+eval_batch_size choice [13107200]
+delete choice [False]
+generate choice [False]

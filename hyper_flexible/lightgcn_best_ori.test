@@ -1,0 +1,6 @@
+model choice ['Observation']
+setting choice ['source_passing']
+learning_rate choice [0.002]
+eval_batch_size choice [13107200]
+delete choice [False]
+generate choice [False]

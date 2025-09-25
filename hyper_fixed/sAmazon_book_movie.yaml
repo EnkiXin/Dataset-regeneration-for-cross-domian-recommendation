@@ -1,0 +1,117 @@
+model: DGLGNN
+target_model: DGLGNN
+dgl_layers: 2
+n_layers: 2
+learning_rate: 0.002
+mapping_function: 'non_linear'
+mlp_hidden_size: [64]
+overlap_batch_size: 300
+latent_factor_model: 'BPR'
+setting: 'merge'
+field_separator: "\t"
+gpu_id: 0
+reproducibility: True
+seed: 2024
+embedding_size: 64
+
+
+connect_way: 'concat'
+lambda_source: 0.8
+lambda_target: 0.8
+drop_rate: 0.1
+reg_weight: 0.1
+stopping_step: 30
+learner: 'adam'
+source_domain:
+  dataset: sAmazon_book
+  USER_ID_FIELD: user_id
+  ITEM_ID_FIELD: item_id
+  RATING_FIELD: rating
+  NEG_PREFIX: neg_
+  LABEL_FIELD: label
+  load_col:
+    inter: [user_id, item_id, rating]
+  # item: [item_id,movie_title]
+  user_inter_num_interval: "[5,inf)"
+  item_inter_num_interval: "[5,inf)"
+  val_interval:
+    rating: "[3,inf)"
+  drop_filter_field: True
+  train_neg_sample_args:
+    sample_num: 10
+    candidate_num: 10
+    distribution: 'uniform'
+target_domain:
+  dataset: sAmazon_movies
+  USER_ID_FIELD: user_id
+  ITEM_ID_FIELD: item_id
+  RATING_FIELD: rating
+  NEG_PREFIX: neg_
+  LABEL_FIELD: label
+  load_col:
+    inter: [user_id, item_id, rating]
+  user_inter_num_interval: "[5,inf)"
+  item_inter_num_interval: "[5,inf)"
+  val_interval:
+    rating: "[3,inf)"
+  drop_filter_field: True
+  train_neg_sample_args:
+    sample_num: 10
+    candidate_num: 10
+    distribution: 'uniform'
+
+epochs: 500
+train_batch_size: 4096
+eval_batch_size: 131072
+valid_metric: HIT@10
+topk: [5,10,20,50]
+eval_args:
+  split: {'RS': [0.8,0.1,0.1]}
+  group_by: user
+  order: RO
+  mode: full
+# generate settings
+community_detection_method: 'louvain'
+generate_model_epochs: 30
+generate_learning_rate: 0.001
+generate_layers: 2
+generate_setting: 'add'
+candidate_edges: 20
+generate_batch: 4096
+# CUT
+sample_num: 3
+single_model:
+  name: LightGCN
+  n_layers: 3
+raw_embedding_loss: True
+transform_weight: 0.1
+
+# CUT
+alpha: 0.2
+lambda: 1e-4
+loss_type: 'BPR'
+gamma: 0.1
+delta: 0.1
+additional_user_samp: 3
+cosine_threshold: 0.9
+
+# HCTS
+curve1: 1.0
+curve2: 1.0
+margin: 0.1
+cts_lamda: 0.001
+ireg_lambda: 0.001
+scale: 0.5
+temp: 0.1
+num_neg_samples: 3
+s_t_transfer: True
+t_s_transfer: True
+ireg: True
+u_u_cts: True
+u_i_cts: True
+i_u_cts: True
+i_i_cts: True
+num_heads: 8
+conv: 'lGCN'
+dglconv: 'LightGCN'
+save_best: True

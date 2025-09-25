@@ -1,0 +1,6 @@
+conv:lightgcn, eval_batch_size:13107200, generate_setting:original, learning_rate:0.0001, model:GraphCDR, train_batch_size:4096
+Valid result:
+recall@5 : 0.0569    recall@10 : 0.0915    recall@20 : 0.1386    recall@50 : 0.2291    mrr@5 : (0.0361+0j)    mrr@10 : (0.0415+0j)    mrr@20 : (0.0451+0j)    mrr@50 : (0.0481+0j)    ndcg@5 : (0.0388+0j)    ndcg@10 : (0.0502+0j)    ndcg@20 : (0.0625+0j)    ndcg@50 : (0.0812+0j)    hit@5 : 0.066    hit@10 : 0.1072    hit@20 : 0.1603    hit@50 : 0.2591    precision@5 : 0.0134    precision@10 : 0.0111    precision@20 : 0.0086    precision@50 : 0.0059
+Test result:
+recall@5 : 0.0598    recall@10 : 0.0944    recall@20 : 0.1441    recall@50 : 0.2457    mrr@5 : (0.0391+0j)    mrr@10 : (0.0441+0j)    mrr@20 : (0.0479+0j)    mrr@50 : (0.0513+0j)    ndcg@5 : (0.0412+0j)    ndcg@10 : (0.0523+0j)    ndcg@20 : (0.0653+0j)    ndcg@50 : (0.0864+0j)    hit@5 : 0.0739    hit@10 : 0.112    hit@20 : 0.166    hit@50 : 0.2775    precision@5 : 0.0154    precision@10 : 0.0119    precision@20 : 0.0091    precision@50 : 0.0063
+
